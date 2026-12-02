@@ -2,6 +2,8 @@ Title: Laws & Regulations | NHTSA
 
 URL Source: https://www.nhtsa.gov/laws-regulations
 
+Published Time: Fri, 20 Feb 2026 02:26:23 GMT
+
 Markdown Content:
 [Skip to feedback](https://www.nhtsa.gov/laws-regulations#fba-button)
 
@@ -391,7 +393,7 @@ Submit
 
 * * *
 
- Estimated time to compete is 3 minutes. All responses are voluntary. Send questions and/or comments about this survey to: [NHTSA Webmaster](mailto:nhtsa.webmaster@dot.gov). 
+ Estimated time to complete is 3 minutes. All responses are voluntary. Send questions and/or comments about this survey to: [NHTSA Webmaster](mailto:nhtsa.webmaster@dot.gov). 
 
 ![Image 11: U.S. flag](https://touchpoints.app.cloud.gov/img/us_flag_small.png)
 
