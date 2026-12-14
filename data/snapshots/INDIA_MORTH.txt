@@ -4,8 +4,6 @@ URL Source: https://morth.nic.in/
 
 Final URL: https://morth.gov.in/#/
 
-Warning: Target URL returned error 400: Bad Request
-
 Markdown Content:
 ![Image 1: Ministry of Road Transport and Highways, Government of India](https://morth.gov.in/assets/images/govtlogo.svg)[Government of India # Ministry of Road Transport and Highways](https://morth.gov.in/#/ "MoRTH")
 
@@ -184,16 +182,7 @@ Manner of Deposition Rules, 2019
 
 ## ![Image 34: Explore User Personas](https://morth.gov.in/assets/images/userpersonas.svg) Explore User Personas
 
-[![Image 35: Persona: for-business-owner](https://morth.gov.in/backend/documents/uploaded/1757657298.png)](https://morth.gov.in/#/persona/details/for-business-owner)
-for-business-owner
-
-[![Image 36: Persona: media](https://morth.gov.in/backend/documents/uploaded/1754386783.png)](https://morth.gov.in/#/persona/details/media)
-media
-
-[![Image 37: Persona: for-researcher](https://morth.gov.in/backend/documents/uploaded/1754386720.png)](https://morth.gov.in/#/persona/details/for-researcher)
-for-researcher
-
-## ![Image 38: Important Links](https://morth.gov.in/assets/images/importantsLinks.svg) Important Links
+## ![Image 35: Important Links](https://morth.gov.in/assets/images/importantsLinks.svg) Important Links
 
 *   [Bhoomi Rashi Portal](https://bhoomirashi.gov.in/auth/revamp/login1.cshtml)
 *   [mParivahan Portal](https://mparivahan.parivahan.gov.in/#/)
@@ -201,7 +190,7 @@ for-researcher
 *   [Datalake](https://datalakem.nhai.gov.in/MORTH/)
 *   [Technical Glossary](https://online.anyflip.com/mctms/ncnj/mobile/index.html)
 
-## ![Image 39: Media Gallery](https://morth.gov.in/assets/images/image.svg) In Social Media
+## ![Image 36: Media Gallery](https://morth.gov.in/assets/images/image.svg) In Social Media
 
 ### X
 
@@ -219,7 +208,7 @@ for-researcher
 
 ### Instagram
 
-![Image 40: Digital Personal Data](https://morth.gov.in/)
+![Image 37: Digital Personal Data](https://morth.gov.in/)
 
 [Video 3](https://morth.gov.in/)
 
@@ -239,14 +228,14 @@ This Website belongs to Ministry of Road Transport and Highways, Government of I
 
 ## Subscribe for Updates
 
-*   [![Image 41: X (formerly Twitter)](https://morth.gov.in/assets/images/X.svg)](https://x.com/MORTHIndia)
-*   [![Image 42: YouTube](https://morth.gov.in/assets/images/YouTube.svg)](https://www.youtube.com/channel/UCTOhBdWjB0FOH1MNa5mEBJg)
-*   [![Image 43: Facebook](https://morth.gov.in/assets/images/Facebook.svg)](https://www.facebook.com/MoRTHIndia/)
-*   [![Image 44: Instagram](https://morth.gov.in/assets/images/Instagram.svg)](https://www.instagram.com/morthindia/)
+*   [![Image 38: X (formerly Twitter)](https://morth.gov.in/assets/images/X.svg)](https://x.com/MORTHIndia)
+*   [![Image 39: YouTube](https://morth.gov.in/assets/images/YouTube.svg)](https://www.youtube.com/channel/UCTOhBdWjB0FOH1MNa5mEBJg)
+*   [![Image 40: Facebook](https://morth.gov.in/assets/images/Facebook.svg)](https://www.facebook.com/MoRTHIndia/)
+*   [![Image 41: Instagram](https://morth.gov.in/assets/images/Instagram.svg)](https://www.instagram.com/morthindia/)
 
-[![Image 45: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 46: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
+[![Image 42: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 43: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
 
-Last Updated On: Dec 12, 2026
+Last Updated On: Dec 13, 2026
 
 This website uses cookies to provide a better user experience.
 
