@@ -172,11 +172,23 @@ Schemes Vacancies Tenders
 
 ## ![Image 34: Recent Documents](https://morth.gov.in/assets/images/recentDocument.svg) Recent Documents
 
+*   [Report](https://morth.gov.in/)
+Arbitral Award
+
+*   [Act and Policies](https://morth.gov.in/)
+Manner of Deposition Rules, 2019
+
 [View more](https://morth.gov.in/#/documents/reports)
 
 ## ![Image 35: Explore User Personas](https://morth.gov.in/assets/images/userpersonas.svg) Explore User Personas
 
 ## ![Image 36: Important Links](https://morth.gov.in/assets/images/importantsLinks.svg) Important Links
+
+*   [Bhoomi Rashi Portal](https://bhoomirashi.gov.in/auth/revamp/login1.cshtml)
+*   [mParivahan Portal](https://mparivahan.parivahan.gov.in/#/)
+*   [Parivahan Sewa Portal](https://parivahan.gov.in/)
+*   [Datalake](https://datalakem.nhai.gov.in/MORTH/)
+*   [Technical Glossary](https://online.anyflip.com/mctms/ncnj/mobile/index.html)
 
 ## ![Image 37: Media Gallery](https://morth.gov.in/assets/images/image.svg) In Social Media
 
@@ -223,7 +235,7 @@ This Website belongs to Ministry of Road Transport and Highways, Government of I
 
 [![Image 43: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 44: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
 
-Last Updated On: Dec 19, 2026
+Last Updated On: Dec 20, 2026
 
 This website uses cookies to provide a better user experience.
 
