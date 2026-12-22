@@ -4,7 +4,7 @@ URL Source: https://morth.nic.in/
 
 Final URL: https://morth.gov.in/
 
-Published Time: Fri, 18 Dec 2026 10:34:52 GMT
+Published Time: Tue, 22 Dec 2026 09:39:32 GMT
 
 Markdown Content:
 ![Image 1: Ministry of Road Transport and Highways, Government of India](https://morth.gov.in/assets/images/govtlogo.svg)[Government of India # Ministry of Road Transport and Highways](https://morth.gov.in/#/ "MoRTH")
@@ -51,26 +51,78 @@ Hide Images
 Default Cursor
 
 *   [मुख्य पृष्ठ](https://morth.gov.in/#/)
+*   [Ministry](javascript:void(0))
+    *   [About Us](https://morth.gov.in/#/ministry/about-us)
+    *   [Our Team](https://morth.gov.in/#/ministry/our-team)
+    *   [Our Wings](https://morth.gov.in/#/ministry/our-wings)
+    *   [Our Organisations](https://morth.gov.in/#/ministry/our-organisation)
+    *   [Directory](https://morth.gov.in/#/ministry/directory)
+
+*   [Offerings](javascript:void(0))
+    *   [Schemes and Services](https://morth.gov.in/#/offerings/schemes-and-services)
+    *   [Service Delivery Platform](https://morth.gov.in/#/offerings/service-delivery-platform)
+    *   [Awards](https://morth.gov.in/#/offerings/awards)
+    *   [Research](https://morth.gov.in/#/offerings/get-research)
+    *   [Signature Projects](https://morth.gov.in/#/offerings/signature-projects)
+    *   [International Collaborations](https://morth.gov.in/#/offerings/international-collaborations)
+    *   [Vacancies](https://morth.gov.in/#/offerings/vacancies)
+    *   [Tenders](https://morth.gov.in/#/offerings/tenders)
+
+*   [Documents](javascript:void(0))
+    *   [Acts and Rules](https://morth.gov.in/#/documents/acts-and-rules)
+    *   [Policies and Regulations](https://morth.gov.in/#/documents/policies-and-regulations)
+    *   [Notifications/Gazette Notifications](https://morth.gov.in/#/documents/gazettes-notifications)
+    *   [Guidelines](https://morth.gov.in/#/documents/guidelines)
+    *   [Circulars/Order/Notices and others](https://morth.gov.in/#/documents/orders-and-notices)
+    *   [Reports/Presentation and Publications](https://morth.gov.in/#/documents/reports)
+    *   [Comprehensive Compendium Circular](https://morth.gov.in/#/documents/comprehensive-compendium-circular)
+    *   [Brochures](https://morth.gov.in/#/documents/brochures)
+
+*   [Media](javascript:void(0))
+    *   [Photos](https://morth.gov.in/#/media/photo)
+    *   [Videos](https://morth.gov.in/#/media/video)
+    *   [Press Release](https://morth.gov.in/#/media/press-release)
+
+*   [Connect](javascript:void(0))
+    *   [Contact Us](https://morth.gov.in/#/connect/contact-us)
+    *   [Directory](https://morth.gov.in/#/connect/directory)
+    *   [Grievance Redressal](https://morth.gov.in/#/connect/grievance-redressal)
+    *   [RTI](https://morth.gov.in/#/connect/rti)
+    *   [Visitor's Pass](https://morth.gov.in/#/connect/visitors-pass)
+    *   [Public Notices](https://morth.gov.in/#/connect/public-notices)
+    *   [Parliament Questions](https://morth.gov.in/#/connect/parliament-questions)
+    *   [Citizen Engagement](https://morth.gov.in/#/connect/citizen-engagement)
 
  × 
 *   [मुख्य पृष्ठ](https://morth.gov.in/#/)
-
-![Image 14: Loading...](https://morth.gov.in/assets/images/loading2.svg)
+*    Ministry  
+*    Offerings  
+*    Documents  
+*    Media  
+*    Connect  
 
 ## Useful Links
+
+*   [Archives](https://morth.gov.in/#/archives)
+*   [Website Policies](https://morth.gov.in/#/website-policies)
+*   [Sitemap](https://morth.gov.in/#/sitemap)
+*   [Contact Us](https://morth.gov.in/#/connect/contact-us)
+*   [Feedback](https://morth.gov.in/#/contact-feedback)
+*   [Related Links](https://morth.gov.in/#/related-links)
+*   [Help](https://morth.gov.in/#/help)
 
 This Website belongs to Ministry of Road Transport and Highways, Government of India
 
 ## Subscribe for Updates
 
-*   [![Image 15: X (formerly Twitter)](https://morth.gov.in/assets/images/X.svg)](https://x.com/MORTHIndia)
-*   [![Image 16: YouTube](https://morth.gov.in/assets/images/YouTube.svg)](https://www.youtube.com/channel/UCTOhBdWjB0FOH1MNa5mEBJg)
-*   [![Image 17: Facebook](https://morth.gov.in/assets/images/Facebook.svg)](https://www.facebook.com/MoRTHIndia/)
-*   [![Image 18: Instagram](https://morth.gov.in/assets/images/Instagram.svg)](https://www.instagram.com/morthindia/)
+*   [![Image 14: X (formerly Twitter)](https://morth.gov.in/assets/images/X.svg)](https://x.com/MORTHIndia)
+*   [![Image 15: YouTube](https://morth.gov.in/assets/images/YouTube.svg)](https://www.youtube.com/channel/UCTOhBdWjB0FOH1MNa5mEBJg)
+*   [![Image 16: Facebook](https://morth.gov.in/assets/images/Facebook.svg)](https://www.facebook.com/MoRTHIndia/)
+*   [![Image 17: Instagram](https://morth.gov.in/assets/images/Instagram.svg)](https://www.instagram.com/morthindia/)
 
-[![Image 19: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 20: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
+[![Image 18: MyGov - Meri Sarkar](https://morth.gov.in/assets/images/mygovmerisarkar.webp)](https://www.mygov.in/)[![Image 19: National Portal Of India](https://morth.gov.in/assets/images/indiaportal.svg)](https://www.india.gov.in/)
 
-Last Updated On: Dec 21, 2026
+Last Updated On: Dec 22, 2026
 
 This website uses cookies to provide a better user experience.
 
